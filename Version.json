@@ -1,8 +1,8 @@
 {
-  "latest_version": "2612.01.02",
+  "latest_version": "2612.01.03",
   "release_date": "2026-12-09",
   "windows": {
-    "url": "https://github.com/Jianraid0515/WaitBoard-For-GoogleTV-AndroidBox/releases/download/V2612.01.02/WaitBoard_v2612.01.02.apk",
+    "url": "https://github.com/Jianraid0515/WaitBoard-For-GoogleTV-AndroidBox/releases/download/V2612.01.03/WaitBoard_v2612.01.03.apk",
     "sha256": ""
   },
   "changelog": [
