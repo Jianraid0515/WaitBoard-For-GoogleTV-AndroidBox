@@ -1,11 +1,13 @@
 {
-  "latest_version": "2611.01.00",
-  "release_date": "2026-11-20",
+  "latest_version": "2612.01.01",
+  "release_date": "2026-12-09",
   "windows": {
-    "url": "https://github.com/Jianraid0515/WaitBoard-For-GoogleTV-AndroidBox/releases/download/V2611.01.00/WaitBoard_v2611.01.00.apk",
+    "url": "https://github.com/Jianraid0515/WaitBoard-For-GoogleTV-AndroidBox/releases/download/V2612.01.01/WaitBoard_v2612.01.01.apk",
     "sha256": ""
   },
   "changelog": [
-    "多媒體播放邏輯修正"
+    "多媒體播放邏輯修正",
+    "優化運行記憶體使用率",
+    "後台設定優化"
   ]
 }
